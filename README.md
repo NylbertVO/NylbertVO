@@ -1,85 +1,77 @@
 # Himanshu Pandey
 
-**Student Developer | Web Development | Technology & Cybersecurity**
+**Student Developer · Web Development · Software & Systems**
 
-I am a student developer interested in understanding how technology works and building practical software projects. I enjoy working on web applications, exploring backend technologies, and learning about cybersecurity, computer networking, and artificial intelligence.
+> Curious about how technology works. Learning by building things that solve practical problems.
 
-My approach is to strengthen the fundamentals, learn through implementation, and improve by building and refining real projects.
+I’m a student developer focused on building a strong foundation in software development. I work on web-based projects and explore how frontend interfaces, backend services, databases, and APIs fit together.
 
-- **Portfolio:** https://nylbert.lovable.app/
-- **GitHub:** https://github.com/NylbertVO
-- **LinkedIn:** https://www.linkedin.com/in/himanshu-pandey-08949a439
+My goal is simple: understand the fundamentals, build useful things, and keep improving through hands-on work.
+
+**Website:** [nylbert.lovable.app](https://nylbert.lovable.app/) · **LinkedIn:** [Himanshu Pandey](https://www.linkedin.com/in/himanshu-pandey-08949a439) · **GitHub:** [@NylbertVO](https://github.com/NylbertVO)
 
 ---
 
-## Technical Interests
+## Focus Areas
 
-- Web development and responsive user interfaces
-- Backend development and API integration
-- Cybersecurity fundamentals and computer networking
-- Artificial intelligence and AI-powered applications
-- Android applications and mobile-friendly software
-- Git, GitHub, and open-source development
+| Area | What I’m exploring |
+| --- | --- |
+| Web development | Responsive interfaces and JavaScript applications |
+| Backend development | APIs, server-side logic, and databases |
+| Cybersecurity & networking | Core concepts, protocols, and practical fundamentals |
+| AI integration | Building applications that use AI services |
+| Android & mobile | Practical, mobile-friendly software |
+| Open source | Git, GitHub, and collaborative development |
 
-## Technologies & Tools
+## Tools & Technologies
 
-**Languages and web technologies**
+**Web:** HTML · CSS · JavaScript  
+**Backend & platforms:** Cloudflare Workers · Cloudflare D1  
+**Development:** Git · GitHub · Vercel · Visual Studio Code
 
-HTML · CSS · JavaScript
+*I’m continuing to develop these skills through projects and practical learning.*
 
-**Platforms and development tools**
+## Selected Work
 
-Git · GitHub · Cloudflare Workers · Cloudflare D1 · Vercel · Visual Studio Code
+### [Computer Buddy AI](https://github.com/NylbertVO/computer-buddy-ai)
 
-**Areas I am currently exploring**
+A mobile-friendly, multilingual computer-learning assistant created to make computer concepts easier to explore.
 
-Cybersecurity · Networking · Backend engineering · AI integration
-
-## Selected Projects
-
-### Computer Buddy AI
-
-A mobile-friendly, multilingual computer-learning assistant designed for a school group.
-
-- Built with HTML, CSS, and JavaScript.
-- Uses Cloudflare Workers for server-side application logic.
-- Uses Cloudflare D1 for chat history.
+- Frontend built with HTML, CSS, and JavaScript.
+- Cloudflare Workers handles server-side application logic.
+- Cloudflare D1 stores chat history.
 - Integrates the Google Gemini API.
-
-Repository: [NylbertVO/computer-buddy-ai](https://github.com/NylbertVO/computer-buddy-ai)
 
 ### SpendWise
 
-A personal expense-tracking application focused on straightforward money management.
+A personal expense tracker designed for simple, local-first money management.
 
-- Tracks income and expenses.
-- Supports budget management and data export.
-- Uses local device storage.
+- Records income and expenses.
+- Includes budget management and data export.
+- Stores data locally on the device.
 
-Privacy policy: [SpendWise Privacy Policy](https://nylbertvo.github.io/spendwise-privacy/)
+[Privacy policy](https://nylbertvo.github.io/spendwise-privacy/)
 
-### Personal Portfolio
+### [Personal Portfolio](https://nylbert.lovable.app/)
 
-A website presenting my background, projects, and online presence.
+A personal website for presenting my work, background, and projects.
 
-Website: [nylbert.lovable.app](https://nylbert.lovable.app/)
+## What I’m Working Towards
 
-## Current Learning Goals
+- Stronger programming and problem-solving fundamentals.
+- A deeper understanding of networking and cybersecurity.
+- Better frontend and backend application architecture.
+- More practical experience with APIs, databases, and AI integration.
+- Learning to contribute effectively to open-source projects.
 
-- Improve programming and software development fundamentals.
-- Build a stronger understanding of networking and cybersecurity.
-- Develop applications with reliable frontend and backend architecture.
-- Learn more about APIs, databases, and AI integration.
-- Gain practical experience with collaborative and open-source development.
+## Find Me Online
 
-## Connect
-
-- GitHub: [@NylbertVO](https://github.com/NylbertVO)
-- LinkedIn: [Himanshu Pandey](https://www.linkedin.com/in/himanshu-pandey-08949a439)
-- X: [@Nylbertvo](https://x.com/Nylbertvo)
-- Instagram: [@nylbertvo](https://www.instagram.com/nylbertvo/)
-- Website: [nylbert.lovable.app](https://nylbert.lovable.app/)
+- [GitHub](https://github.com/NylbertVO)
+- [LinkedIn](https://www.linkedin.com/in/himanshu-pandey-08949a439)
+- [X](https://x.com/Nylbertvo)
+- [Instagram](https://www.instagram.com/nylbertvo/)
+- [Portfolio](https://nylbert.lovable.app/)
 
 ---
 
-*Learning continuously. Building thoughtfully. Improving through practice.*
+*Understand the system. Build with purpose. Improve with every iteration.*
