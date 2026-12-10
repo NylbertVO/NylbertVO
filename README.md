@@ -48,21 +48,30 @@ I'm continuing to learn how these systems work and how to manage them independen
 
 ## AI Tools
 
-- ChatGPT
-- Google Gemini
-- Lovable
+<p>
+  <img src="https://img.shields.io/badge/ChatGPT-24292f?style=flat-square&logo=openai&logoColor=white" alt="ChatGPT" />
+  <img src="https://img.shields.io/badge/Gemini-24292f?style=flat-square&logo=googlegemini&logoColor=white" alt="Google Gemini" />
+  <img src="https://img.shields.io/badge/Lovable-24292f?style=flat-square&logo=lovable&logoColor=white" alt="Lovable" />
+  <img src="https://img.shields.io/badge/Google%20Antigravity-24292f?style=flat-square&logo=google&logoColor=white" alt="Google Antigravity" />
+</p>
 
 ## Cybersecurity Exploration
 
-- Burp Suite — explored
+<p>
+  <img src="https://img.shields.io/badge/Burp%20Suite-24292f?style=flat-square&logo=burpsuite&logoColor=white" alt="Burp Suite" />
+</p>
+
+*Burp Suite — explored.*
 
 ## Connect
 
-- [GitHub](https://github.com/NylbertVO)
-- [LinkedIn](https://www.linkedin.com/in/himanshu-pandey-08949a439)
-- [X](https://x.com/Nylbertvo)
-- [Instagram](https://www.instagram.com/nylbertvo/)
-- [Portfolio](https://nylbert.lovable.app/)
+<p>
+  <a href="https://github.com/NylbertVO"><img src="https://img.shields.io/badge/GitHub-24292f?style=flat-square&logo=github&logoColor=white" alt="GitHub" /></a>
+  <a href="https://www.linkedin.com/in/himanshu-pandey-08949a439"><img src="https://img.shields.io/badge/LinkedIn-24292f?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://x.com/Nylbertvo"><img src="https://img.shields.io/badge/X-24292f?style=flat-square&logo=x&logoColor=white" alt="X" /></a>
+  <a href="https://www.instagram.com/nylbertvo/"><img src="https://img.shields.io/badge/Instagram-24292f?style=flat-square&logo=instagram&logoColor=white" alt="Instagram" /></a>
+  <a href="https://t.me/Nylbertvo"><img src="https://img.shields.io/badge/Telegram-24292f?style=flat-square&logo=telegram&logoColor=white" alt="Telegram" /></a>
+</p>
 
 ---
 
