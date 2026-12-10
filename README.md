@@ -12,26 +12,32 @@ I'm still at the learning stage and focus on understanding the fundamentals step
 
 ## Interests
 
-- Cybersecurity and ethical hacking
-- Computer networking
-- Artificial intelligence
-- Servers and Linux
-- Web and app development
-- Computer science
+<p>
+  <img src="https://img.shields.io/badge/Cybersecurity-000000?style=flat-square&logo=hackthebox&logoColor=white" alt="Cybersecurity" />
+  <img src="https://img.shields.io/badge/Networking-000000?style=flat-square&logo=cisco&logoColor=white" alt="Networking" />
+  <img src="https://img.shields.io/badge/Artificial%20Intelligence-000000?style=flat-square&logo=openai&logoColor=white" alt="Artificial Intelligence" />
+  <img src="https://img.shields.io/badge/Servers%20%26%20Linux-000000?style=flat-square&logo=linux&logoColor=white" alt="Servers and Linux" />
+  <img src="https://img.shields.io/badge/Web%20Development-000000?style=flat-square&logo=html5&logoColor=white" alt="Web Development" />
+  <img src="https://img.shields.io/badge/App%20Development-000000?style=flat-square&logo=android&logoColor=white" alt="App Development" />
+  <img src="https://img.shields.io/badge/Computer%20Science-000000?style=flat-square&logo=codeforces&logoColor=white" alt="Computer Science" />
+</p>
 
 ## Networking Concepts
 
-I'm learning and building my understanding of:
-
-- OSI Model and TCP/IP Model
-- IPv4 and IPv6
-- DNS and DHCP
-- MAC addresses
-- Ports and protocols
-- HTTP and HTTPS
-- Routers and switches
-- Firewalls
-- Subnetting and VPNs
+<p>
+  <img src="https://img.shields.io/badge/OSI%20Model-000000?style=flat-square&logo=osi&logoColor=white" alt="OSI Model" />
+  <img src="https://img.shields.io/badge/TCP%2FIP-000000?style=flat-square&logo=wireshark&logoColor=white" alt="TCP/IP" />
+  <img src="https://img.shields.io/badge/IPv4%20%2F%20IPv6-000000?style=flat-square&logo=internetarchive&logoColor=white" alt="IPv4 and IPv6" />
+  <img src="https://img.shields.io/badge/DNS-000000?style=flat-square&logo=cloudflare&logoColor=white" alt="DNS" />
+  <img src="https://img.shields.io/badge/DHCP-000000?style=flat-square&logo=ubiquiti&logoColor=white" alt="DHCP" />
+  <img src="https://img.shields.io/badge/MAC%20Address-000000?style=flat-square&logo=ethernet&logoColor=white" alt="MAC Address" />
+  <img src="https://img.shields.io/badge/Ports%20%26%20Protocols-000000?style=flat-square&logo=protocolsdotio&logoColor=white" alt="Ports and Protocols" />
+  <img src="https://img.shields.io/badge/HTTP%20%2F%20HTTPS-000000?style=flat-square&logo=https&logoColor=white" alt="HTTP and HTTPS" />
+  <img src="https://img.shields.io/badge/Routers%20%26%20Switches-000000?style=flat-square&logo=cisco&logoColor=white" alt="Routers and Switches" />
+  <img src="https://img.shields.io/badge/Firewalls-000000?style=flat-square&logo=fortinet&logoColor=white" alt="Firewalls" />
+  <img src="https://img.shields.io/badge/Subnetting-000000?style=flat-square&logo=ipfs&logoColor=white" alt="Subnetting" />
+  <img src="https://img.shields.io/badge/VPN-000000?style=flat-square&logo=wireguard&logoColor=white" alt="VPN" />
+</p>
 
 ## Servers & Infrastructure
 
@@ -49,16 +55,16 @@ I'm continuing to learn how these systems work and how to manage them independen
 ## AI Tools
 
 <p>
-  <img src="https://img.shields.io/badge/ChatGPT-24292f?style=flat-square&logo=openai&logoColor=white" alt="ChatGPT" />
-  <img src="https://img.shields.io/badge/Gemini-24292f?style=flat-square&logo=googlegemini&logoColor=white" alt="Google Gemini" />
-  <img src="https://img.shields.io/badge/Lovable-24292f?style=flat-square&logo=lovable&logoColor=white" alt="Lovable" />
-  <img src="https://img.shields.io/badge/Google%20Antigravity-24292f?style=flat-square&logo=google&logoColor=white" alt="Google Antigravity" />
+  <img src="https://img.shields.io/badge/ChatGPT-000000?style=flat-square&logo=openai&logoColor=white" alt="ChatGPT" />
+  <img src="https://img.shields.io/badge/Gemini-000000?style=flat-square&logo=googlegemini&logoColor=white" alt="Google Gemini" />
+  <img src="https://img.shields.io/badge/Lovable-000000?style=flat-square&logo=lovable&logoColor=white" alt="Lovable" />
+  <img src="https://img.shields.io/badge/Google%20Antigravity-000000?style=flat-square&logo=google&logoColor=white" alt="Google Antigravity" />
 </p>
 
 ## Cybersecurity Exploration
 
 <p>
-  <img src="https://img.shields.io/badge/Burp%20Suite-24292f?style=flat-square&logo=burpsuite&logoColor=white" alt="Burp Suite" />
+  <img src="https://img.shields.io/badge/Burp%20Suite-000000?style=flat-square&logo=burpsuite&logoColor=white" alt="Burp Suite" />
 </p>
 
 *Burp Suite — explored.*
@@ -66,11 +72,11 @@ I'm continuing to learn how these systems work and how to manage them independen
 ## Connect
 
 <p>
-  <a href="https://github.com/NylbertVO"><img src="https://img.shields.io/badge/GitHub-24292f?style=flat-square&logo=github&logoColor=white" alt="GitHub" /></a>
-  <a href="https://www.linkedin.com/in/himanshu-pandey-08949a439"><img src="https://img.shields.io/badge/LinkedIn-24292f?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="https://x.com/Nylbertvo"><img src="https://img.shields.io/badge/X-24292f?style=flat-square&logo=x&logoColor=white" alt="X" /></a>
-  <a href="https://www.instagram.com/nylbertvo/"><img src="https://img.shields.io/badge/Instagram-24292f?style=flat-square&logo=instagram&logoColor=white" alt="Instagram" /></a>
-  <a href="https://t.me/Nylbertvo"><img src="https://img.shields.io/badge/Telegram-24292f?style=flat-square&logo=telegram&logoColor=white" alt="Telegram" /></a>
+  <a href="https://github.com/NylbertVO"><img src="https://img.shields.io/badge/GitHub-000000?style=flat-square&logo=github&logoColor=white" alt="GitHub" /></a>
+  <a href="https://www.linkedin.com/in/himanshu-pandey-08949a439"><img src="https://img.shields.io/badge/LinkedIn-000000?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://x.com/Nylbertvo"><img src="https://img.shields.io/badge/X-000000?style=flat-square&logo=x&logoColor=white" alt="X" /></a>
+  <a href="https://www.instagram.com/nylbertvo/"><img src="https://img.shields.io/badge/Instagram-000000?style=flat-square&logo=instagram&logoColor=white" alt="Instagram" /></a>
+  <a href="https://t.me/Nylbertvo"><img src="https://img.shields.io/badge/Telegram-000000?style=flat-square&logo=telegram&logoColor=white" alt="Telegram" /></a>
 </p>
 
 ---
