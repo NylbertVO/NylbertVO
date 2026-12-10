@@ -6,9 +6,9 @@ Class 9 CBSE student from India, curious about how technology works and how digi
 
 ## About Me
 
-I'm exploring computer science, networking, cybersecurity, and software development. I use AI tools to plan, design, and build digital projects while learning the concepts behind them.
+I'm a student exploring computer science, networking, cybersecurity, and server infrastructure. I use AI tools to help plan and build digital projects while learning how the technology works.
 
-I'm still at the learning stage and focus on understanding the fundamentals step by step.
+I'm focused on understanding the fundamentals and gradually becoming more independent.
 
 ## Interests
 
