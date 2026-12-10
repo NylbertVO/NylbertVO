@@ -41,14 +41,17 @@ I'm still at the learning stage and focus on understanding the fundamentals step
 
 ## Servers & Infrastructure
 
-I have explored these topics through AI-assisted, guided workflows:
+I've explored these topics through AI-assisted, guided workflows:
 
-- How servers work
-- Web servers, hosting, and domains
-- DNS
-- Linux commands
-- Client-server architecture
-- Cloudflare
+<p>
+  <img src="https://img.shields.io/badge/Server%20Basics-000000?style=flat-square&logo=serverfault&logoColor=white" alt="Server Basics" />
+  <img src="https://img.shields.io/badge/Web%20Servers-000000?style=flat-square&logo=nginx&logoColor=white" alt="Web Servers" />
+  <img src="https://img.shields.io/badge/Hosting-000000?style=flat-square&logo=vercel&logoColor=white" alt="Hosting" />
+  <img src="https://img.shields.io/badge/Domains%20%26%20DNS-000000?style=flat-square&logo=cloudflare&logoColor=white" alt="Domains and DNS" />
+  <img src="https://img.shields.io/badge/Linux%20Commands-000000?style=flat-square&logo=linux&logoColor=white" alt="Linux Commands" />
+  <img src="https://img.shields.io/badge/Client--Server%20Architecture-000000?style=flat-square&logo=serverfault&logoColor=white" alt="Client-Server Architecture" />
+  <img src="https://img.shields.io/badge/Cloudflare-000000?style=flat-square&logo=cloudflare&logoColor=white" alt="Cloudflare" />
+</p>
 
 I'm continuing to learn how these systems work and how to manage them independently.
 
