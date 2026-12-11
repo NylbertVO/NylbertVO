@@ -68,9 +68,10 @@ I'm continuing to learn how these systems work and how to manage them independen
 
 <p>
   <a href="https://portswigger.net/burp" target="_blank"><img src="https://img.shields.io/badge/Burp%20Suite-000000?style=flat-square&logo=burpsuite&logoColor=white" alt="Burp Suite" /></a>
+  <a href="https://nmap.org/" target="_blank"><img src="https://img.shields.io/badge/Nmap-000000?style=flat-square&logo=nmap&logoColor=white" alt="Nmap" /></a>
 </p>
 
-*Burp Suite — explored.*
+*Burp Suite and Nmap — explored.*
 
 ## Connect
 
