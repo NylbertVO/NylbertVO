@@ -79,11 +79,6 @@ I've explored these areas through guided, AI-assisted workflows and am working t
 
 I use AI tools to support planning, learning, and building, while aiming to understand the work rather than just copy generated output.
 
-## Projects
-
-- **[Personal Website](https://nylbert.lovable.app/)** — My personal website, built as an ongoing web-development project.
-- **SpendWise** — A personal expense-tracking app focused on recording income and expenses, managing budgets, and keeping data on the device. [Privacy policy](https://nylbertvo.github.io/spendwise-privacy/).
-
 ## Connect
 
 <p>
